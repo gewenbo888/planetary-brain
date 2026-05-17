@@ -33,6 +33,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "The Planetary Brain · 行星大脑" }],
     title: "THE PLANETARY BRAIN",
     description: "The internet is evolving into a planetary-scale nervous system.",
     url: "https://planetary-brain.psyverse.fun/",
@@ -42,6 +43,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "THE PLANETARY BRAIN",
     description: "The internet is evolving into a planetary-scale nervous system.",
