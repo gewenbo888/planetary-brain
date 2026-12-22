@@ -87,6 +87,73 @@ export default function Home() {
       ))}
 
       <FinalSequence />
+
+      {/* Sovereign Infrastructure */}
+      <section className="relative z-10 border-t border-line bg-bg/90">
+        <div className="mx-auto max-w-[1480px] px-6 py-20">
+          <div className="eyebrow text-neural mb-2">
+            SOVEREIGN INFRASTRUCTURE · 现实主权基础设施
+          </div>
+          <h2 className="monumental text-3xl md:text-4xl text-ink mb-3">
+            Own your node in the planetary brain.
+          </h2>
+          <p className="text-[14px] text-ink/75 leading-relaxed max-w-3xl">
+            Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
+          </p>
+          <p className="cjk mt-2 text-[13px] text-muted leading-relaxed max-w-3xl">
+            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
+          </p>
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <a
+              href="https://psyverse.fun/pay?src=planetary-brain"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cell p-7 hover:border-signal transition-colors block"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-signal mb-2">
+                DIGITAL OS · $29 / $49 · ¥99 / ¥199
+              </div>
+              <h3 className="text-2xl font-display text-ink mb-2">
+                Reality Sovereignty · 《现实主权》五卷本
+              </h3>
+              <p className="text-sm text-ink/70 leading-relaxed">
+                94-page vector PDF + offline Web-Book + Obsidian vault on autonomous one-person industrial systems and 0%-cut settlement.
+              </p>
+              <div className="mt-4 font-mono text-xs text-signal">
+                Unlock via psyverse.fun/pay →
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=planetary-brain"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cell p-7 hover:border-neural transition-colors block"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-neural mb-2">
+                PRODUCTION BUNDLE · $59 VS $1,663
+              </div>
+              <h3 className="text-2xl font-display text-ink mb-2">
+                Sovereign AI Hub (79 Tools · 77 Kits)
+              </h3>
+              <p className="text-sm text-ink/70 leading-relaxed">
+                79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
+              </p>
+              <div className="mt-4 font-mono text-xs text-neural">
+                Open Sovereign AI Hub →
+              </div>
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs text-muted">
+            <a href="https://ai-for-money.psyverse.fun/?src=planetary-brain" target="_blank" rel="noopener noreferrer" className="hover:text-ink transition-colors">
+              AI for Money Playbooks ↗
+            </a>
+            <a href="https://psyverse.fun/payment?src=planetary-brain" target="_blank" rel="noopener noreferrer" className="hover:text-ink transition-colors">
+              WeChat · Alipay · Base USDC · PayPal ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </>
   );
